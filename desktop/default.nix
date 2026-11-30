@@ -9,6 +9,7 @@
     ./touchpad.nix
     ./applications.nix
     ./localsend.nix
+    ./remmina.nix
 
     # ./gnome/gnome.nix
 
