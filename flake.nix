@@ -84,6 +84,19 @@
     # 当前锁定的 nixpkgs 还没有 pi-coding-agent。
     nixpkgs-pi.url = "github:NixOS/nixpkgs/nixos-unstable";
 
+    # opencodex：本地网关，给 Codex / Claude Code 等客户端换模型。
+    # CLI 用上游发布的独立可执行包；skill 只存在于源码仓库，所以另锁一份源码。
+    # 两个输入按同一个发布 tag 对齐，升级时一起改这两行和
+    # home/szchan/ai/integrations/opencodex/default.nix 里的 version。
+    opencodex-cli = {
+      url = "https://github.com/lidge-jun/opencodex/releases/download/v2.100.12/ocx-2.100.12-bun-linux-x64.tar.gz";
+      flake = false;
+    };
+    opencodex = {
+      url = "github:lidge-jun/opencodex/v2.100.12";
+      flake = false;
+    };
+
     # ---- skills ----
 
     # 这些输入跟随上游默认分支。修订记录在 flake.lock，用 nix flake update 更新。

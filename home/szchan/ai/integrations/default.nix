@@ -9,6 +9,7 @@
     ./vercel
     ./graphify
     ./astryx
+    ./opencodex
     ./1password
   ];
 }

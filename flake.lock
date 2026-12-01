@@ -516,6 +516,36 @@
         "type": "github"
       }
     },
+    "opencodex": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796042630,
+        "narHash": "sha256-HTjlOO+3IXd+JMgwr3YjOKmPe5STWVpaxf7zBknA/uY=",
+        "owner": "lidge-jun",
+        "repo": "opencodex",
+        "rev": "740109d34e36dbc3feba27fb30d427f240e9075d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "lidge-jun",
+        "ref": "v2.100.12",
+        "repo": "opencodex",
+        "type": "github"
+      }
+    },
+    "opencodex-cli": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796050465,
+        "narHash": "sha256-7t8Pg9oRaf4vVcrMMOwQosbEbNeRdgemxhAG/bejFyw=",
+        "type": "tarball",
+        "url": "https://github.com/lidge-jun/opencodex/releases/download/v2.100.12/ocx-2.100.12-bun-linux-x64.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://github.com/lidge-jun/opencodex/releases/download/v2.100.12/ocx-2.100.12-bun-linux-x64.tar.gz"
+      }
+    },
     "remotion-skills": {
       "flake": false,
       "locked": {
@@ -548,6 +578,8 @@
         "nixvim": "nixvim",
         "obsidian-skills": "obsidian-skills",
         "omp": "omp",
+        "opencodex": "opencodex",
+        "opencodex-cli": "opencodex-cli",
         "remotion-skills": "remotion-skills",
         "t3code": "t3code",
         "vercel-skills": "vercel-skills"
