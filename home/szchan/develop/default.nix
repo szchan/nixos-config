@@ -14,6 +14,7 @@
     ./cursor.nix
     ./btop.nix
     # ./opencode.nix
+    ./termscp.nix
 
     ./environment
 

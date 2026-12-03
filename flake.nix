@@ -97,6 +97,8 @@
       flake = false;
     };
 
+    # orca.url = "github:elsirion/orca-nix";
+
     # ---- skills ----
 
     # 这些输入跟随上游默认分支。修订记录在 flake.lock，用 nix flake update 更新。
